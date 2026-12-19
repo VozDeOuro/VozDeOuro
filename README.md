@@ -1,135 +1,99 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFFF,50:B622D6,100:FF00FF&height=280&section=header&text=Lucas%20Carvalho&fontSize=64&fontColor=0D1117&animation=fadeIn&fontAlignY=32&desc=Cyber%20Security%20Analyst%20%C2%B7%20Toronto%2C%20Canada&descSize=22&descAlignY=52" width="100%" />
+<!-- Picture rule: a source that tests the width must not also test prefers-color-scheme. GitHub rewrites the media of
+     theme sources for viewers with a fixed theme, and the width test would be lost. Phone files theme themselves. -->
 
-<div align="center">
+<img src="assets/header.svg" width="100%" alt="Lucas Carvalho, Security Automation Engineer in Toronto. The CN Tower and the waterfront under a sage moon.">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Penetration+Testing+%7C+Vulnerability+Management;SOC+Operations+%7C+Threat+Hunting;Malware+Analysis+%7C+Detection+Engineering;Security+Automation+in+Python+%26+Bash;Homelab+Addict+%E2%80%94+if+it+has+an+IP%2C+I+secure+it" alt="Typing SVG" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg">
+    <img src="assets/tagline.svg" width="540" alt="I automate security work in Python, hunt threats, write YARA rules, run an Unraid homelab with 85 containers and reverse engineer malware.">
+  </picture>
+  <br>
+  <a href="https://www.linkedin.com/in/lucasgcarvalho/"><img src="assets/linkedin.svg" width="110" alt="Lucas Carvalho on LinkedIn"></a>
+  <a href="mailto:lucas@lcsv.com.br"><img src="assets/email.svg" width="184" alt="Email lucas@lcsv.com.br"></a>
+  <a href="https://carvalho.to"><img src="assets/site.svg" width="134" alt="carvalho.to"></a>
+</p>
 
-<br/>
-
-<a href="https://linkedin.com/in/lucasgcarvalho"><img src="https://img.shields.io/badge/LinkedIn-lucasgcarvalho-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FFFF&labelColor=0D1117&color=FF00FF" /></a>
-<a href="mailto:lucas@lcsv.com.br"><img src="https://img.shields.io/badge/Email-lucas%40lcsv.com.br-0D1117?style=for-the-badge&logo=protonmail&logoColor=00FFFF&labelColor=0D1117&color=FF00FF" /></a>
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="35"> $ whoami
-
-<div align="center">
-
-<img src="assets/whoami-terminal.svg" alt="animated terminal" width="740" />
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> Arsenal
-
-<div align="center">
-
-### 🟣 Offense
-<img src="https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=FF00FF" />
-<img src="https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=FF00FF" />
-<img src="https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=FF00FF" />
-<img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=gnometerminal&logoColor=FF00FF" />
-<img src="https://img.shields.io/badge/OSINT-0D1117?style=for-the-badge&logo=searxng&logoColor=FF00FF" />
-<img src="https://img.shields.io/badge/sqlmap-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGMDBGRiI%2BPHBhdGggZD0iTTEyIDJDNy42IDIgNCAzLjMgNCA1djE0YzAgMS43IDMuNiAzIDggM3M4LTEuMyA4LTNWNWMwLTEuNy0zLjYtMy04LTNabTAgMmMzLjcgMCA1LjkuOSA2IDEtLjEuMS0yLjMgMS02IDFzLTUuOS0uOS02LTFjLjEtLjEgMi4zLTEgNi0xWm02IDE1Yy0uMS4xLTIuMyAxLTYgMXMtNS45LS45LTYtMXYtMi40YzEuNS45IDMuNiAxLjQgNiAxLjRzNC41LS41IDYtMS40Wm0wLTVjLS4xLjEtMi4zIDEtNiAxcy01LjktLjktNi0xVjkuNkM3LjUgMTAuNSA5LjYgMTEgMTIgMTFzNC41LS41IDYtMS40WiIvPjwvc3ZnPg%3D%3D" />
-
-### 🔵 Defense & SOC
-<img src="https://img.shields.io/badge/CrowdStrike-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRkZGRiI%2BPHBhdGggZD0iTTEyIDIgNCA1djZjMCA1IDMuNCA5LjcgOCAxMSA0LjYtMS4zIDgtNiA4LTExVjVaIi8%2BPC9zdmc%2B" />
-<img src="https://img.shields.io/badge/IBM_QRadar-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBGRkZGIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI1Ii8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMS41IiBmaWxsPSIjMDBGRkZGIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNMTIgMTJsNi02Ii8%2BPC9zdmc%2B" />
-<img src="https://img.shields.io/badge/Tenable_%2F_Nessus-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRkZGRiI%2BPHBhdGggZD0iTTEyIDVDNiA1IDEuNyA5LjYgMSAxMmMuNyAyLjQgNSA3IDExIDdzMTAuMy00LjYgMTEtN2MtLjctMi40LTUtNy0xMS03Wm0wIDExYTQgNCAwIDEgMSAwLTggNCA0IDAgMCAxIDAgOFptMC02YTIgMiAwIDEgMCAwIDQgMiAyIDAgMCAwIDAtNFoiLz48L3N2Zz4%3D" />
-<img src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FFFF" />
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRkZGRiI%2BPHBhdGggZD0iTTMgM2g0djRIM3pNMTAgM2g0djRoLTR6TTE3IDNoNHY0aC00ek0zIDEwaDR2NEgzek0xMCAxMGg0djRoLTR6TTE3IDEwaDR2NGgtNHpNMyAxN2g0djRIM3pNMTAgMTdoNHY0aC00eiIvPjwvc3ZnPg%3D%3D" />
-
-### 🧬 Reverse Engineering & Malware
-<img src="https://img.shields.io/badge/IDA_Pro-0D1117?style=for-the-badge&logo=hackaday&logoColor=B622D6" />
-<img src="https://img.shields.io/badge/x64dbg-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I2MjJENiI%2BPHBhdGggZD0iTTE5IDhoLTEuOGE2IDYgMCAwIDAtMS40LTEuOWwxLjMtMS4zLTEuNC0xLjQtMS44IDEuOEE1LjkgNS45IDAgMCAwIDEyIDVjLS43IDAtMS4zLjEtMS45LjNMOC4zIDMuNCA2LjkgNC44bDEuMyAxLjNBNiA2IDAgMCAwIDYuOCA4SDV2MmgxLjFjLS4xLjMtLjEuNy0uMSAxdjFINXYyaDF2MWMwIC4zIDAgLjcuMSAxSDV2MmgxLjhjMSAxLjggMyAzIDUuMiAzczQuMi0xLjIgNS4yLTNIMTl2LTJoLTEuMWMuMS0uMy4xLS43LjEtMXYtMWgxdi0yaC0xdi0xYzAtLjMgMC0uNy0uMS0xSDE5VjhaIi8%2BPC9zdmc%2B" />
-<img src="https://img.shields.io/badge/YARA-0D1117?style=for-the-badge&logo=virustotal&logoColor=B622D6" />
-
-### 🎮 Playground
-<img src="https://img.shields.io/badge/Tower-Unraid_Homelab-0D1117?style=for-the-badge&logo=unraid&logoColor=00FFFF&labelColor=0D1117&color=FF00FF" />
-<img src="https://img.shields.io/badge/30%2B_Containers-0D1117?style=for-the-badge&logo=docker&logoColor=00FFFF" />
-<img src="https://img.shields.io/badge/Dual--WAN_%2B_Failover-0D1117?style=for-the-badge&logo=cloudflare&logoColor=FF00FF" />
-
-### ⚙️ Stack
-<img src="https://skillicons.dev/icons?i=python,bash,linux,arch,docker,git,github,cpp,php,mysql,postgres,mongodb,nginx,cloudflare,raspberrypi,vscode&perline=8" />
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="35"> Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VozDeOuro&theme=radical" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=VozDeOuro&theme=radical&utcOffset=-5" width="49%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VozDeOuro&theme=radical" width="32.5%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=VozDeOuro&theme=radical" width="32.5%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VozDeOuro&bg_color=0D1117&color=00FFFF&line=FF00FF&point=00FFFF&area=true&area_color=2D0A31&hide_border=false&border_color=30363D" width="95%" />
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/gjrYDwbjnK8x36xZIO/giphy.gif" width="35"> Featured
-
-<table align="center">
-<tr>
-<td width="50%">
-
-### 🔍 [FiveM-Backdoor-find](https://github.com/VozDeOuro/FiveM-Backdoor-find)
-Malware & backdoor detector for FiveM script plugins — static analysis of obfuscated Lua payloads.
-
-<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FFFF" /> <img src="https://img.shields.io/github/stars/VozDeOuro/FiveM-Backdoor-find?style=flat-square&color=FF00FF&labelColor=0D1117" />
-
-</td>
-<td width="50%">
-
-### 🤖 [scripts](https://github.com/VozDeOuro/scripts)
-Automation scripts for home server ops — monitoring, maintenance, media pipeline glue.
-
-<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FFFF" /> <img src="https://img.shields.io/github/stars/VozDeOuro/scripts?style=flat-square&color=FF00FF&labelColor=0D1117" />
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🚀 [LCSV_Launcher](https://github.com/VozDeOuro/LCSV_Launcher)
-Custom Minecraft launcher in C++ with self-hosted update distribution.
-
-<img src="https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus&logoColor=00FFFF" /> <img src="https://img.shields.io/github/last-commit/VozDeOuro/LCSV_Launcher?style=flat-square&color=FF00FF&labelColor=0D1117" />
-
-</td>
-<td width="50%">
-
-### 🐧 [dotfiles-public](https://github.com/VozDeOuro/dotfiles-public)
-Arch Linux dotfiles — shell, terminal, and tooling config.
-
-<img src="https://img.shields.io/badge/Shell-0D1117?style=flat-square&logo=gnubash&logoColor=00FFFF" /> <img src="https://img.shields.io/github/last-commit/VozDeOuro/dotfiles-public?style=flat-square&color=FF00FF&labelColor=0D1117" />
-
-</td>
-</tr>
-</table>
-
----
-
-## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="35"> Contribution Snake
-
-<div align="center">
+## Boot log
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
-  <img alt="contribution snake" src="assets/github-snake-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/boot-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boot-dark.svg">
+  <img src="assets/boot-light.svg" width="100%" alt="Terminal: journalctl -b -u lucas. A boot log with years as timestamps. 2012: BackTrack 5, before Kali existed. WEP and WPS cracking, RFID and NFC card cloning, MITM, session hijacking. The rest is classified. 2016: first home server, an old notebook with Ubuntu Server, Samba and LGSM. 201x: ran a Garry's Mod server, read third-party Lua plugins, found malicious code. 2019: CTF podiums, Santander Security Cup 2nd and BSides São Paulo 3rd. Went to H2HC. 2020: first security job. First paycheck, 4 years after the first server. 2020: eCPPTv2. FIAP Cyber Defense, 2nd in class. Fireshell CTF 2nd. 2021: ISP router, rooted it and patched its kernel, a month of work. They swapped the model instead. 2021: DFIR and threat hunting, LockBit response for banks and retailers. Unbricked a friend's motherboard with an SPI clip on the BIOS chip. 2022: unlocked my own Xbox 360, NAND dump and glitch chain. 2024: vulnerability management, Tenable on 800+ assets, triage time down 96%. 2026: Seneca graduate certificate in cybersecurity, Honours, GPA 3.9. 2026: Security Automation Engineer, Toronto. Homelab today: an Unraid server, 85 containers, 22 scheduled jobs. OK: up 10 years, on payroll for 6.">
 </picture>
 
-</div>
+## Arsenal
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,50:B622D6,100:00FFFF&height=120&section=footer" width="100%" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/defense-dark.svg">
+    <img src="assets/defense.svg" width="396" alt="Detection and response: Tenable, Nessus, Wazuh, YARA, MITRE ATT&amp;CK, Wireshark, threat hunting and DFIR">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/testing-dark.svg">
+    <img src="assets/testing.svg" width="396" alt="Testing and reversing: Burp Suite, Nmap, Metasploit, Frida, x64dbg, IDA, Kali Linux and OSINT">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/automation-dark.svg">
+    <img src="assets/automation.svg" width="396" alt="Automation: Python, Bash, PHP, Lua, Git, GitHub Actions, PostgreSQL, SAST and DAST">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/lab-dark.svg">
+    <img src="assets/lab.svg" width="396" alt="Homelab: Unraid, Docker, Trivy, CrowdSec, Authentik SSO, Cloudflare WAF and Arch Linux">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/network-dark.svg">
+    <img src="assets/network.svg" width="396" alt="Network: UniFi, firewalls and geo-blocking, IPv4 subnetting, policy-based routing, dual-WAN failover, DNS and Traefik">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hardware-dark.svg">
+    <img src="assets/hardware.svg" width="396" alt="Hardware: SPI flash dump and reflash, router rooting and boot patching, and Xbox 360 NAND dumps">
+  </picture>
+</p>
+
+## Quest log
+
+<p align="center">
+  <a href="https://github.com/VozDeOuro/voz.cron"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/feat-voz-cron-dark.svg">
+    <img src="assets/feat-voz-cron.svg" width="396" alt="Main quest: voz.cron. Unraid plugin, a full rewrite of User Scripts. PHP 8.4, MIT, 305 tests. Submitted to Community Applications. Open the repo.">
+  </picture></a>
+  <a href="https://github.com/VozDeOuro/FiveM-Backdoor-find"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/feat-fivem-dark.svg">
+    <img src="assets/feat-fivem.svg" width="396" alt="Side quest: FiveM-Backdoor-find. Python static scanner that hunts malicious Lua and JS in FiveM scripts. It began with a Garry's Mod server and a habit of reading plugins first. Open the repo.">
+  </picture></a>
+  <a href="https://github.com/VozDeOuro/LCSV_Launcher"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/feat-launcher-dark.svg">
+    <img src="assets/feat-launcher.svg" width="396" alt="Side quest: LCSV_Launcher. A PrismLauncher fork (C++/Qt6) with a SHA-512 content store. Credit to the PrismLauncher team upstream. Open the repo.">
+  </picture></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/feat-clickfix-dark.svg">
+    <img src="assets/feat-clickfix.svg" width="396" alt="Boss defeated: a 5-stage ClickFix infection chain, reversed in one day. Moves: UA cloaking, payload hidden in a BMP, process hollowing into calc.exe, hash-resolved APIs, Steam dead-drop C2, Chrome app-bound encryption bypass. Private case: no write-up, no link.">
+  </picture>
+</p>
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <img src="assets/stats.svg" width="396" alt="Last 12 months: active days, longest streak in days, and the share of contributions made in private repositories.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/weekly-dark.svg">
+    <img src="assets/weekly.svg" width="396" alt="Bar chart of my contributions per week over the last 12 months, with the busiest week highlighted in sage.">
+  </picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/snake-phone.svg">
+  <img src="assets/snake.svg" width="100%" alt="My GitHub contribution calendar for the last year as one purple and sage grid, one square per day, bigger squares for busier days. A snake eats every active day in date order and grows with each bite, a little for a small square and a lot for a big one, then curls up in the empty days after today while the calendar grows back.">
+</picture>
+</p>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/coffee-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/coffee-dark.svg">
+  <img src="assets/coffee-light.svg" width="100%" alt="Terminal: sudo pacman -S coffee. error: target not found: coffee. Fine. Scheduling it in voz.cron: 0 7 * * *">
+</picture>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="184" viewBox="0 0 388 184" font-family="Arial, 'Liberation Sans', sans-serif">
+<title>Side quest: FiveM-Backdoor-find. Python static scanner that hunts malicious Lua and JS in FiveM scripts. It began with a Garry&#x27;s Mod server and a habit of reading plugins first.</title>
+<rect x=".5" y=".5" width="387" height="183" rx="10" fill="#F7F4FB" stroke="#DED4EA"/>
+<g transform="translate(18 18) scale(3)"><path fill="#9865CF" d="M5 0h5v1h-5zM3 1h2v1h-2zM10 1h2v1h-2zM2 2h1v1h-1zM12 2h1v1h-1zM1 3h1v1h-1zM6 3h4v1h-4zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM9 4h2v1h-2zM13 4h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM9 5h2v1h-2zM13 5h1v1h-1zM1 6h1v1h-1zM5 6h2v1h-2zM8 6h3v1h-3zM13 6h1v1h-1zM2 7h1v1h-1zM6 7h3v1h-3zM12 7h1v1h-1zM3 8h2v1h-2zM10 8h1v1h-1zM5 9h5v1h-5zM12 10h3v1h-3zM10 11h1v1h-1zM14 11h2v1h-2zM11 12h1v1h-1zM15 12h1v1h-1zM12 13h3v1h-3z"/><path fill="#B895DD" d="M5 1h5v1h-5zM3 2h3v1h-3zM9 2h3v1h-3zM2 3h2v1h-2zM10 3h3v1h-3zM2 4h1v1h-1zM4 4h1v1h-1zM11 4h2v1h-2zM2 5h1v1h-1zM4 5h1v1h-1zM11 5h2v1h-2zM2 6h3v1h-3zM11 6h2v1h-2zM3 7h3v1h-3zM9 7h3v1h-3zM5 8h5v1h-5zM11 9h2v1h-2zM10 10h2v1h-2zM11 11h1v1h-1zM13 11h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1z"/><path fill="#F6EBE3" d="M6 2h3v1h-3zM4 3h2v1h-2zM3 4h1v1h-1zM3 5h1v1h-1zM12 11h1v1h-1zM13 12h1v1h-1z"/><path fill="#64418D" d="M11 8h2v1h-2zM10 9h1v1h-1zM13 9h1v1h-1zM8 10h2v1h-2zM9 11h1v1h-1zM10 12h1v1h-1zM11 13h1v1h-1zM12 14h2v1h-2z"/></g>
+<text x="80" y="33" font-size="13" font-weight="700" letter-spacing="1.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#486043">SIDE QUEST</text>
+<text x="80" y="58" font-size="20" font-weight="700" fill="#4A2A74">FiveM-Backdoor-find</text>
+<text x="18" y="96" font-size="15" fill="#3A3046">Python static scanner that hunts malicious Lua and</text>
+<text x="18" y="116" font-size="15" fill="#3A3046">JS in FiveM scripts. It began with a Garry&#x27;s Mod</text>
+<text x="18" y="136" font-size="15" fill="#3A3046">server and a habit of reading plugins first.</text>
+<path transform="translate(18 155) scale(1.2)" fill="#486043" d="M3 0h7v7H8V3.4L1.4 10 0 8.6 6.6 2H3z"/><text x="38" y="166" font-size="15" font-weight="700" fill="#486043">Open the repo</text>
+</svg>

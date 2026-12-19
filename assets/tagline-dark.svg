@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="36" viewBox="0 0 540 36" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+<title>Security automation, detection, an Unraid homelab and malware analysis</title>
+<style>
+@keyframes roll {0%{transform:translateY(0)}3.44%{transform:translateY(0px)}4%{transform:translateY(-36px)}7.44%{transform:translateY(-36px)}8%{transform:translateY(-72px)}11.44%{transform:translateY(-72px)}12%{transform:translateY(-108px)}15.44%{transform:translateY(-108px)}16%{transform:translateY(-144px)}99.99%{transform:translateY(-144px)}100%{transform:translateY(0)}}
+.roll {animation:roll 90s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.roll{animation:none}}
+</style>
+<clipPath id="slot"><rect width="540" height="36"/></clipPath>
+<path fill="#A3B596" transform="translate(12 18)" d="M-2 -8h4v6h6v4H2v6h-4V2h-6v-4h6z"/><path fill="#A3B596" transform="translate(528 18)" d="M-2 -8h4v6h6v4H2v6h-4V2h-6v-4h6z"/><g clip-path="url(#slot)"><g class="roll">
+<text x="270" y="25" text-anchor="middle" font-size="21" font-weight="bold" fill="#B895DD">I automate security work in Python.</text>
+<text x="270" y="61" text-anchor="middle" font-size="21" font-weight="bold" fill="#B895DD">I hunt threats and write YARA rules.</text>
+<text x="270" y="97" text-anchor="middle" font-size="21" font-weight="bold" fill="#B895DD">My Unraid homelab runs 85 containers.</text>
+<text x="270" y="133" text-anchor="middle" font-size="21" font-weight="bold" fill="#B895DD">I reverse engineer malware.</text>
+<text x="270" y="169" text-anchor="middle" font-size="21" font-weight="bold" fill="#B895DD">I automate security work in Python.</text>
+</g></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="194" viewBox="0 0 388 194" font-family="Arial, 'Liberation Sans', sans-serif">
+<title>Boss defeated: ClickFix chain. A 5-stage ClickFix infection chain, reversed in one day. Moves: UA cloaking, payload hidden in a BMP, process hollowing into calc.exe, hash-resolved APIs, Steam dead-drop C2, Chrome app-bound encryption bypass. Private case: no write-up, no link.</title>
+<rect x=".5" y=".5" width="387" height="193" rx="10" fill="#F7F4FB" stroke="#DED4EA"/>
+<g transform="translate(18 18) scale(3)"><path fill="#64418D" d="M3 1h1v1h-1zM12 1h1v1h-1zM4 2h1v1h-1zM11 2h1v1h-1zM1 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM13 6h1v1h-1zM1 8h1v1h-1zM7 8h1v1h-1zM14 8h1v1h-1zM2 9h1v1h-1zM7 9h1v1h-1zM12 9h1v1h-1zM7 10h1v1h-1zM1 11h1v1h-1zM7 11h1v1h-1zM14 11h1v1h-1zM2 12h1v1h-1zM7 12h1v1h-1zM12 12h1v1h-1zM7 13h1v1h-1z"/><path fill="#9865CF" d="M5 3h6v1h-6zM4 4h1v1h-1zM11 4h1v1h-1zM3 5h1v1h-1zM11 5h1v1h-1zM3 6h1v1h-1zM12 6h1v1h-1zM3 7h10v1h-10zM3 8h4v1h-4zM8 8h5v1h-5zM3 9h4v1h-4zM8 9h4v1h-4zM3 10h4v1h-4zM8 10h4v1h-4zM3 11h4v1h-4zM8 11h5v1h-5zM3 12h4v1h-4zM8 12h4v1h-4zM4 13h3v1h-3zM8 13h4v1h-4zM5 14h6v1h-6z"/><path fill="#B895DD" d="M5 4h6v1h-6zM4 5h2v1h-2zM7 5h1v1h-1zM9 5h2v1h-2zM4 6h8v1h-8z"/><path fill="#F6EBE3" d="M6 5h1v1h-1zM8 5h1v1h-1z"/></g>
+<text x="80" y="33" font-size="13" font-weight="700" letter-spacing="1.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#486043">BOSS DEFEATED</text>
+<text x="80" y="58" font-size="20" font-weight="700" fill="#4A2A74">ClickFix chain</text>
+<text x="18" y="96" font-size="15" fill="#3A3046">A 5-stage ClickFix infection chain, reversed in one</text>
+<text x="18" y="116" font-size="15" fill="#3A3046">day. Moves: UA cloaking, payload hidden in a BMP,</text>
+<text x="18" y="136" font-size="15" fill="#3A3046">process hollowing into calc.exe, hash-resolved APIs,</text>
+<text x="18" y="156" font-size="15" fill="#3A3046">Steam dead-drop C2, Chrome app-bound encryption</text>
+<text x="18" y="176" font-size="15" fill="#3A3046">bypass. Private case: no write-up, no link.</text>
+</svg>

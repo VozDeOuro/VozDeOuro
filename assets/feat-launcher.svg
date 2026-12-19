@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="194" viewBox="0 0 388 194" font-family="Arial, 'Liberation Sans', sans-serif">
+<title>Side quest: LCSV_Launcher. A PrismLauncher fork (C++/Qt6) with a SHA-512 content store. Credit to the PrismLauncher team upstream.</title>
+<rect x=".5" y=".5" width="387" height="193" rx="10" fill="#F7F4FB" stroke="#DED4EA"/>
+<g transform="translate(18 18) scale(3)"><path fill="#A3B596" d="M1 1h14v1h-14zM1 2h14v1h-14zM1 3h2v1h-2zM4 3h5v1h-5zM10 3h5v1h-5zM3 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1z"/><path fill="#486043" d="M3 3h1v1h-1zM9 3h1v1h-1zM1 4h2v1h-2zM4 4h2v1h-2zM7 4h2v1h-2zM10 4h2v1h-2zM13 4h2v1h-2zM2 5h1v1h-1zM4 5h2v1h-2zM8 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1z"/><path fill="#64418D" d="M1 5h1v1h-1zM3 5h1v1h-1zM6 5h2v1h-2zM9 5h1v1h-1zM11 5h2v1h-2zM14 5h1v1h-1zM1 6h5v1h-5zM7 6h8v1h-8zM1 7h10v1h-10zM12 7h3v1h-3zM1 8h1v1h-1zM3 8h12v1h-12zM1 9h7v1h-7zM9 9h6v1h-6zM1 10h3v1h-3zM5 10h8v1h-8zM14 10h1v1h-1zM1 11h14v1h-14zM1 12h6v1h-6zM8 12h7v1h-7zM1 13h14v1h-14z"/><path fill="#9865CF" d="M6 6h1v1h-1zM11 7h1v1h-1zM2 8h1v1h-1zM8 9h1v1h-1zM4 10h1v1h-1zM13 10h1v1h-1zM7 12h1v1h-1z"/></g>
+<text x="80" y="33" font-size="13" font-weight="700" letter-spacing="1.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#486043">SIDE QUEST</text>
+<text x="80" y="58" font-size="20" font-weight="700" fill="#4A2A74">LCSV_Launcher</text>
+<text x="18" y="96" font-size="15" fill="#3A3046">A PrismLauncher fork (C++/Qt6) with a SHA-512</text>
+<text x="18" y="116" font-size="15" fill="#3A3046">content store. Credit to the PrismLauncher team</text>
+<text x="18" y="136" font-size="15" fill="#3A3046">upstream.</text>
+<path transform="translate(18 165) scale(1.2)" fill="#486043" d="M3 0h7v7H8V3.4L1.4 10 0 8.6 6.6 2H3z"/><text x="38" y="176" font-size="15" font-weight="700" fill="#486043">Open the repo</text>
+</svg>

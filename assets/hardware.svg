@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="120" viewBox="0 0 388 120" font-family="Arial, 'Liberation Sans', sans-serif">
+<title>Hardware: SPI flash dump and reflash, Router root and boot patching, Xbox 360 NAND dumps</title>
+<rect x=".5" y=".5" width="387" height="119" rx="10" fill="#F7F4FB" stroke="#DED4EA"/>
+<g transform="translate(17 33) scale(3.5)"><path fill="#B895DD" d="M3 1h1v1h-1zM5 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM5 7h5v1h-5zM5 9h3v1h-3zM3 12h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM9 12h1v1h-1zM11 12h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1z"/><path fill="#9865CF" d="M2 3h11v1h-11zM2 4h1v1h-1zM12 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM2 9h1v1h-1zM12 9h1v1h-1zM2 10h1v1h-1zM12 10h1v1h-1zM2 11h11v1h-11z"/><path fill="#2D1B4E" d="M3 4h9v1h-9zM3 5h1v1h-1zM5 5h7v1h-7zM3 6h9v1h-9zM3 7h2v1h-2zM10 7h2v1h-2zM3 8h9v1h-9zM3 9h2v1h-2zM8 9h4v1h-4zM3 10h9v1h-9z"/><path fill="#A3B596" d="M4 5h1v1h-1z"/></g>
+<text x="91" y="32" font-size="20" font-weight="700" fill="#4A2A74">Hardware</text>
+<text x="91" y="58" font-size="17" fill="#3A3046">SPI flash dump and reflash</text>
+<text x="91" y="81" font-size="17" fill="#3A3046">Router root and boot patching</text>
+<text x="91" y="104" font-size="17" fill="#3A3046">Xbox 360 NAND dumps</text>
+</svg>

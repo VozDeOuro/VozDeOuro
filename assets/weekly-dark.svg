@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="140" viewBox="0 0 388 140" font-family="Arial, 'Liberation Sans', sans-serif">
+<title>Contributions per week from December 2025 to December 2026, busiest week 229.</title>
+<style>
+@keyframes rise {0%,1.33%{transform:scaleY(.15)}2.33%,99.5%{transform:scaleY(1)}100%{transform:scaleY(.15)}}
+.bars {transform-origin:0 104px;animation:rise 90s ease-out infinite}
+@media (prefers-reduced-motion:reduce){.bars{animation:none}}
+</style>
+<rect x=".5" y=".5" width="387" height="139" rx="10" fill="#1C152A" stroke="#413054"/>
+<text x="20" y="34" font-size="20" font-weight="700" fill="#B895DD">Contributions per week</text>
+<path d="M20 104.5H368" stroke="#413054"/>
+<g class="bars">
+<rect x="20.0" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="26.6" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="33.1" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="39.7" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="46.3" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="52.8" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="59.4" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="66.0" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="72.5" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="79.1" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="85.7" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="92.2" y="92" width="4.6" height="12" fill="#9865CF"/>
+<rect x="98.8" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="105.4" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="111.9" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="118.5" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="125.1" y="100" width="4.6" height="4" fill="#9865CF"/>
+<rect x="131.6" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="138.2" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="144.8" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="151.3" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="157.9" y="91" width="4.6" height="13" fill="#9865CF"/>
+<rect x="164.5" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="171.0" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="177.6" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="184.2" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="190.7" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="197.3" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="203.8" y="100" width="4.6" height="4" fill="#9865CF"/>
+<rect x="210.4" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="217.0" y="99" width="4.6" height="5" fill="#9865CF"/>
+<rect x="223.5" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="230.1" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="236.7" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="243.2" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="249.8" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="256.4" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="262.9" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="269.5" y="96" width="4.6" height="8" fill="#9865CF"/>
+<rect x="276.1" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="282.6" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="289.2" y="102.5" width="4.6" height="1.5" fill="#413054"/>
+<rect x="295.8" y="94" width="4.6" height="10" fill="#9865CF"/>
+<rect x="302.3" y="50" width="4.6" height="54" fill="#A3B596"/>
+<rect x="308.9" y="94" width="4.6" height="10" fill="#9865CF"/>
+<rect x="315.5" y="95" width="4.6" height="9" fill="#9865CF"/>
+<rect x="322.0" y="64" width="4.6" height="40" fill="#9865CF"/>
+<rect x="328.6" y="95" width="4.6" height="9" fill="#9865CF"/>
+<rect x="335.2" y="65" width="4.6" height="39" fill="#9865CF"/>
+<rect x="341.7" y="78" width="4.6" height="26" fill="#9865CF"/>
+<rect x="348.3" y="101" width="4.6" height="3" fill="#9865CF"/>
+<rect x="354.9" y="96" width="4.6" height="8" fill="#9865CF"/>
+<rect x="361.4" y="101" width="4.6" height="3" fill="#9865CF"/>
+</g>
+<g font-size="14" fill="#CDBEDD">
+<text x="20" y="126">Dec 2025</text>
+<text x="368" y="126" text-anchor="end">Dec 2026</text>
+<text x="194.0" y="126" text-anchor="middle">best week <tspan font-weight="700" fill="#A3B596">229</tspan></text>
+</g></svg>

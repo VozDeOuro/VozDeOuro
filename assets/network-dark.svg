@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="120" viewBox="0 0 388 120" font-family="Arial, 'Liberation Sans', sans-serif">
+<title>Network: UniFi · Firewalls · Geo-blocking, IPv4 subnetting · Policy routing, Dual-WAN failover · DNS · Traefik</title>
+<rect x=".5" y=".5" width="387" height="119" rx="10" fill="#1C152A" stroke="#413054"/>
+<g transform="translate(17 33) scale(3.5)"><path fill="#F6EBE3" d="M2 1h1v1h-1zM13 1h1v1h-1zM11 9h2v1h-2z"/><path fill="#A3B596" d="M2 2h1v1h-1zM13 2h1v1h-1zM2 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM13 4h1v1h-1zM2 5h1v1h-1zM13 5h1v1h-1zM3 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1z"/><path fill="#9865CF" d="M1 6h14v1h-14zM1 7h1v1h-1zM14 7h1v1h-1zM1 8h1v1h-1zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM1 10h1v1h-1zM14 10h1v1h-1zM1 11h1v1h-1zM14 11h1v1h-1zM1 12h14v1h-14z"/><path fill="#B895DD" d="M2 7h12v1h-12zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h12v1h-12z"/><path fill="#2D1B4E" d="M3 8h10v1h-10zM4 9h1v1h-1zM6 9h1v1h-1zM8 9h3v1h-3zM3 10h10v1h-10z"/><path fill="#64418D" d="M2 13h2v1h-2zM12 13h2v1h-2z"/></g>
+<text x="91" y="32" font-size="20" font-weight="700" fill="#B895DD">Network</text>
+<text x="91" y="58" font-size="17" fill="#F6EBE3">UniFi · Firewalls · Geo-blocking</text>
+<text x="91" y="81" font-size="17" fill="#F6EBE3">IPv4 subnetting · Policy routing</text>
+<text x="91" y="104" font-size="17" fill="#F6EBE3">Dual-WAN failover · DNS · Traefik</text>
+</svg>
