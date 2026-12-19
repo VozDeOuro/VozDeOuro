@@ -20,9 +20,9 @@ COMMAND = "journalctl -b -u lucas"
 # (stamp, phone rows of <= 33 characters, desktop rows of <= 70 characters, key line)
 # x = year or month not on record. An empty phone list keeps the entry off the phone.
 BOOT = [
-    ("2012.x", ["backtrack 5, before kali existed.", "wep, wps, rfid/nfc cloning, mitm.", "the rest is classified."],
-     ["backtrack 5, before kali existed. wep + wps cracking, rfid + nfc card",
-      "cloning, mitm, session hijacking. the rest is classified."], False),
+    ("2012.x", ["backtrack 5: wep/wps, rfid/nfc,", "mitm. the rest is classified."],
+     ["backtrack 5: wep + wps cracking, rfid + nfc card cloning, mitm,",
+      "session hijacking. the rest is classified."], False),
     ("2016.x", ["first server: old notebook, lgsm"], ["first home server: an old notebook, ubuntu-server, samba, lgsm"], False),
     ("201x.x", ["gmod: found malicious lua plugins"], ["ran a gmod server: read third-party lua plugins, found malicious code"], False),
     ("2019.x", ["2 ctf podiums. went to h2hc"], ["ctf podiums: santander security cup 2nd, bsides sp 3rd. went to h2hc"], False),
