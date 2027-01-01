@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="388" height="140" viewBox="0 0 388 140" font-family="Arial, 'Liberation Sans', sans-serif">
-<title>Contributions per week from December 2025 to December 2026, busiest week 229.</title>
+<title>Contributions per week from December 2025 to January 2027, busiest week 229.</title>
 <style>
 @keyframes rise {0%,1.33%{transform:scaleY(.15)}2.33%,99.5%{transform:scaleY(1)}100%{transform:scaleY(.15)}}
 .bars {transform-origin:0 104px;animation:rise 90s ease-out infinite}
@@ -65,6 +65,6 @@
 </g>
 <g font-size="14" fill="#5A4C6B">
 <text x="20" y="126">Dec 2025</text>
-<text x="368" y="126" text-anchor="end">Dec 2026</text>
+<text x="368" y="126" text-anchor="end">Jan 2027</text>
 <text x="194.0" y="126" text-anchor="middle">best week <tspan font-weight="700" fill="#486043">229</tspan></text>
 </g></svg>
